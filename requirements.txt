@@ -1,0 +1,13 @@
+torch
+torchvision
+torchaudio
+transformers
+datasets
+numpy
+pandas
+matplotlib
+psutil
+onnx
+onnxruntime
+onnxruntime-gpu
+streamlit
